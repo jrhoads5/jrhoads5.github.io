@@ -11,7 +11,7 @@ h1{font-size:28px;margin:0}h2{margin-top:32px;font-size:20px}a{color:#c2410c}
 </style></head><body>
 <header><img src="icon128.png" alt=""><span>Order Splitter for YNAB</span></header>
 <h1>Privacy Policy – Order Splitter for YNAB</h1>
-<p><strong>Last updated: November 20, 2026</strong></p>
+<p><strong>Last updated: December 22, 2026</strong></p>
 <p>Order Splitter for YNAB (&quot;Order Splitter&quot;, &quot;the extension&quot;) is a Chrome extension that matches your Amazon orders to transactions in your YNAB plan, adds item names to transaction memos and, if you choose, splits transactions by item and category. This policy explains exactly what data the extension touches and what it does with it.</p>
 <h2>The short version</h2>
 <ul>
@@ -27,14 +27,14 @@ h1{font-size:28px;margin:0}h2{margin-top:32px;font-size:20px}a{color:#c2410c}
 <p><strong>3. Your choices.</strong> The extension remembers, on your computer, which YNAB category you picked for an item, so it can suggest the same category next time (Pro), and your settings.</p>
 <h2>How data is stored and secured</h2>
 <ul>
-<li><strong>YNAB access token:</strong> When you connect with &quot;Connect YNAB&quot; (OAuth), YNAB gives the extension an access token that expires after 2 hours. It is kept only in Chrome&#39;s in-memory session storage and is deleted when the browser closes. If you instead paste a YNAB Personal Access Token (a testing option), it is stored in Chrome&#39;s extension storage on your computer until you disconnect.</li>
+<li><strong>YNAB access token:</strong> When you connect with &quot;Connect YNAB&quot; (OAuth), YNAB gives the extension an access token that expires after 2 hours. It is kept only in Chrome&#39;s in-memory session storage and is deleted when the browser closes, when you disconnect, or when it expires. Order Splitter connects to YNAB only through this OAuth sign-in; there is no option to paste a token.</li>
 <li><strong>Order details:</strong> To avoid re-loading old pages, details of orders older than 10 days (items, prices, totals, charges) are cached in Chrome&#39;s extension storage on your computer (up to 1,500 orders). YNAB transactions are not stored; they are loaded fresh each time and kept in memory only while the page is open.</li>
 <li><strong>Category choices and settings:</strong> stored in Chrome&#39;s extension storage on your computer until you delete them.</li>
 <li>All connections to YNAB, Amazon and Polar use HTTPS. Data never leaves your computer except (a) requests to api.ynab.com to read and update your YNAB data, (b) requests to amazon.com to load your own order pages, and (c) if you activate a Pro license, a request to api.polar.sh that contains only your license key and our organization ID.</li>
 <li>The extension&#39;s code is packaged with the extension; it does not download or run remote code.</li>
 </ul>
 <h2>How long data is kept</h2>
-<p>OAuth tokens: up to 2 hours, or until the browser closes. Cached orders, category choices, settings and a pasted Personal Access Token: until you remove them (see below) or uninstall the extension, which deletes all of it.</p>
+<p>OAuth tokens: up to 2 hours, or until the browser closes or you disconnect. Cached orders, category choices and settings: until you remove them (see below) or uninstall the extension, which deletes all of it.</p>
 <h2>Sharing</h2>
 <p>We do not sell, rent, share or transfer your YNAB or Amazon data to anyone. The only parties that receive data are YNAB (the updates you approve), Amazon (ordinary page requests from your own browser, exactly as if you opened the pages), and, if you choose to activate a Pro license, Polar (see Payments and licensing).</p>
 <h2>Payments and licensing</h2>
